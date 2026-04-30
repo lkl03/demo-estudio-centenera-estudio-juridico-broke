@@ -1,2 +1,7 @@
-# demo-estudio-centenera-estudio-juridico-broke
-Demo web para Estudio Centenera | estudio juridico. broker de seguros. — diseñada por eterlab.
+# Estudio Centenera | estudio juridico. broker de seguros.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
